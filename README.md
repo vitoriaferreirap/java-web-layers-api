@@ -22,6 +22,16 @@ não implementados.
 - Java 17 instalado
 - Maven (ou use o Maven Wrapper incluso, sem precisar instalar nada)
 
+## Endpoints disponíveis
+- **GET** '/status' (validação simples - confirma que API está no ar)
+
+- [x] Primeiro endpoint com teste unitário (health-check)
+- [ ] Modelagem de domínio (contas, clientes, transações)
+- [ ] Camada de service com regras de negócio
+- [ ] Testes de integração
+- [ ] Documentação de API (OpenAPI/Swagger)
+- [ ] CI/CD
+
 ### Executando
 
 \`\`\`bash
