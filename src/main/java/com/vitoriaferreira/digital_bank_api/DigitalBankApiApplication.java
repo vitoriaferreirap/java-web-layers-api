@@ -1,13 +1,13 @@
-package com.vitoriaferreira.java_web_layers_api;
+package com.vitoriaferreira.digital_bank_api;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class JavaWebLayersApiApplication {
+public class DigitalBankApiApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(JavaWebLayersApiApplication.class, args);
+		SpringApplication.run(DigitalBankApiApplication.class, args);
 	}
 
 }
