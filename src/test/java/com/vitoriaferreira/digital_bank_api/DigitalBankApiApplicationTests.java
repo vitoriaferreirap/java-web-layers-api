@@ -1,10 +1,10 @@
-package com.vitoriaferreira.java_web_layers_api;
+package com.vitoriaferreira.digital_bank_api;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class JavaWebLayersApiApplicationTests {
+class DigitalBankApiApplicationTests {
 
 	@Test
 	void contextLoads() {

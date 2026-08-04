@@ -1,4 +1,4 @@
-package com.vitoriaferreira.java_web_layers_api.controller;
+package com.vitoriaferreira.digital_bank_api.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;

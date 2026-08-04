@@ -1,8 +1,10 @@
-package com.vitoriaferreira.java_web_layers_api.controller;
+package com.vitoriaferreira.digital_bank_api.controller;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import org.junit.jupiter.api.Test;
+
+import com.vitoriaferreira.digital_bank_api.controller.StatusController;
 
 public class StatusControllerTest {
     @Test
