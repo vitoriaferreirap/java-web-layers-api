@@ -19,8 +19,11 @@ modelagem de domínio ainda por vir.
 
 - Java 17
 - Spring Boot 4.0.7
-- Spring Web
-- Maven
+  - Spring Web — camada de API REST
+  - Spring Data JPA — persistência e ORM
+  - Spring Boot Test (JUnit + MockMvc) — testes
+- Maven — build e gerenciamento de dependências
+- PostgreSQL — banco de dados relacional
 
 ## Como rodar o projeto
 
